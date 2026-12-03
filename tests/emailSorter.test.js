@@ -1,4 +1,4 @@
-const sort = require('../emailSorter');
+const sort = require('../src/emailSorter');
 
 test('Email sorts by domain first', () => {
     expect(sort(["jill@mail.com", "john@example.com", "jane@example.com"]))

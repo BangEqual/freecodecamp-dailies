@@ -1,4 +1,4 @@
-const spookify = require('../spookify');
+const spookify = require('../src/spookify');
 
 test('It spookifies text correctly', () => {
     expect(spookify("hello_world")).toBe("HeLlO~wOrLd");
