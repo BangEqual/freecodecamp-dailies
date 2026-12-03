@@ -1,4 +1,4 @@
-const isValidIPv4 = require('../src/src/isValidIpv4');
+const isValidIPv4 = require('../src/isValidIpv4');
 
 test('Module test true for valid ips only', () => {
     expect(isValidIPv4("192.168.1.1")).toBe(true);
