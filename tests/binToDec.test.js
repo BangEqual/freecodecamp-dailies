@@ -1,4 +1,4 @@
-const toDecimal = require("../binToDec");
+const toDecimal = require("../src/binToDec");
 
 test('BinToDec returns correct value', () => {
     expect(toDecimal("101")).toStrictEqual(5);

@@ -1,4 +1,4 @@
-const sequence = require('../sequence');
+const sequence = require('../src/sequence');
 
 test('Sequence works as expected', () => { 
     expect(sequence(5)).toBe("12345");

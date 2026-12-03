@@ -1,4 +1,4 @@
-const navigate = require('../navigator');
+const navigate = require('../src/navigator');
 
 test('navigates correctly', () => {
     expect(navigate(["Visit About Us", "Back", "Forward"])).toBe('About Us');

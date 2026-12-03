@@ -1,4 +1,4 @@
-const format = require('../format');
+const format = require('../src/format');
 
 test('Formats the time correctly', () => {
     expect(format(500)).toBe("8:20");

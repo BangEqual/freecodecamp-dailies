@@ -1,4 +1,4 @@
-const verify = require('../signature');
+const verify = require('../src/signature');
 
 test('signature verifies correctly', () => {
     expect(verify("foo", "bar", 57)).toStrictEqual(true);

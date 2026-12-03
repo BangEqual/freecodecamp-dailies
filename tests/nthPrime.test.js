@@ -1,4 +1,4 @@
-const nthPrime = require('../nthPrime');
+const nthPrime = require('../src/nthPrime');
 
 test('Gets prime for given index', () => {
     expect(nthPrime(5)).toBe(11);
