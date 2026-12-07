@@ -1,5 +1,5 @@
 function difference(arr1, arr2) {
-    differences = [];
+    let differences = [];
     
     for (let i = 0; i < arr1.length; i++) {
         if (!arr2.includes(arr1[i])) {
