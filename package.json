@@ -6,6 +6,7 @@
     "test": "tests"
   },
   "scripts": {
+    "lint": "npx eslint .",
     "test": "jest"
   },
   "author": "Tom McQuillan",

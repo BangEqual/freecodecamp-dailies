@@ -1,4 +1,4 @@
-const difference = require('../src/difference')
+const difference = require('../src/difference');
 
 test ("Returns difference between two arrays", ()=> {
     expect(difference([1, 2, 3], [3, 4, 5])).toStrictEqual([1, 2, 4, 5]);
