@@ -7,7 +7,7 @@
   },
   "scripts": {
     "lint": "npx eslint .",
-    "test": "jest"
+    "test": "npm run lint && jest"
   },
   "author": "Tom McQuillan",
   "license": "ISC",
